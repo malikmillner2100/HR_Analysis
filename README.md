@@ -4,7 +4,7 @@
 Analyze the metrics of a company and determine what links are connected to those who chose to leave.
 
 ### Data Set
-- [HR Dataset](https://drive.google.com/file/d/1u3xJ7JvMXJeySBJ099Gq6_qpDHK1X26N/view?usp=sharing).
+- [HR Dataset](https://drive.google.com/file/d/1u3xJ7JvMXJeySBJ099Gq6_qpDHK1X26N/view?usp=sharing)
 
 ### Tools
 - Power BI for data visualisation - [View](https://app.powerbi.com/links/GYXkTenPmR?ctid=92ec3794-b8f0-4f93-b733-7a30a8a2b51b&pbi_source=linkShare) or [Download](https://drive.google.com/file/d/1-PqEraByA4HhAfiKmZldYiRCVLlMkES0/view?usp=sharing)
